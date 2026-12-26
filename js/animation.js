@@ -20,7 +20,7 @@
 
   function initGalerie($) {
     var isAnimating = false;
-    var $galerie = $('#galerie');
+    var $galerie = $('.galerie');
     var $items = $galerie.find('img');
 
     if ($galerie.length === 0 || $items.length === 0) {
@@ -95,8 +95,21 @@
 
       $sections.each(function () {
         var $sec = $(this);
-        var texte = ($sec.attr('id') + ' ' + $sec.text()).toLowerCase();
-        $sec.toggle(texte.indexOf(q) !== -1);
+        var $cartes = $sec.find('[data-search]');
+
+        if ($cartes.length > 0) {
+          var visibles = 0;
+          $cartes.each(function () {
+            var $carte = $(this);
+            var match = String($carte.attr('data-search')).toLowerCase().indexOf(q) !== -1;
+            $carte.toggle(match);
+            if (match) visibles++;
+          });
+          $sec.toggle(visibles > 0);
+        } else {
+          var texte = ($sec.attr('id') + ' ' + $sec.text()).toLowerCase();
+          $sec.toggle(texte.indexOf(q) !== -1);
+        }
       });
     }
 
