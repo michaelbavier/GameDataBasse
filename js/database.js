@@ -8,6 +8,26 @@ window.GAME_DATABASE = [
     image: 'public/assets/image/Elden Ring.jpg',
     lien: '#jeux',
     tags: ['elden ring', 'action-rpg', 'monde ouvert', 'fromsoftware', 'boss', 'equipement']
+  },
+  {
+    id: 'cyberpunk-2077',
+    titre: 'Cyberpunk 2077',
+    genre: 'Action-RPG futuriste',
+    description:
+      "Un RPG d'action en monde ouvert dans Night City, mêlant fusillades, piratage rapide, implants cybernétiques et choix narratifs.",
+    image: 'public/assets/image/Cyberpunk 2077.jpg',
+    lien: '#jeux',
+    tags: ['cyberpunk 2077', 'action-rpg', 'futuriste', 'night city', 'equipement', 'quetes']
+  },
+  {
+    id: 'dragons-dogma-dark-arisen',
+    titre: "Dragon's Dogma: Dark Arisen",
+    genre: 'Action-RPG',
+    description:
+      "Un RPG d'action centré sur les combats contre des créatures géantes, le système de pions et l'exploration souterraine de l'île de Bitterblack.",
+    image: 'public/assets/image/Dragon Dogma Dark Arisen.jpg',
+    lien: '#jeux',
+    tags: ['dragons dogma', 'dark arisen', 'action-rpg', 'pions', 'boss', 'equipement']
   }
 ];
 
