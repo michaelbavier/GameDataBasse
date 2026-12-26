@@ -8,14 +8,15 @@
     <link rel="stylesheet" href="public/assets/css/style.css">
 </head>
 <body>
-
     <div class="container">
         <header class="menu">
-            <nav class="navbar">
-                <h1 class="database">Game Database</h1>
+            <nav class="navbar" aria-label="Navigation principale">
+                <a href="#top" class="database-link">
+                    <h1 class="database">Game Database</h1>
+                </a>
 
                 <input type="checkbox" id="menu-toggle" class="menu-toggle">
-                <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu">☰</label>
+                <label for="menu-toggle" class="burger" aria-label="Ouvrir ou fermer le menu">☰</label>
 
                 <ul class="nav-links">
                     <li><a href="#jeux">Jeux</a></li>
@@ -27,33 +28,27 @@
             </nav>
         </header>
 
-        <main>
-          
-          <form class="Search" role="search">
-            <label for="search-input" class="sr-only"> Rechercher un jeu</label>
-            <input id="search-input" type="search" placeholder="Rechercher un jeu...">
-            <button type="submit"> Chercher</button>
-          </form>
-            <div class="galerie-wrapper">
-                <section id="galerie" class="galerie">
-                    <img src="public/assets/image/Paysage.jpg" class="active" alt="Paysage 1">
-                    <img src="public/assets/image/Paysages.jpg" alt="Paysage 2" loading="lazy">
-                </section>
-                <div class="galerie-controles">
-                    <button type="button" id="flechePrecedente" aria-label="Image précédente">‹</button>
-                    <button type="button" id="flecheSuivante" aria-label="Image suivante">›</button>
-                </div>
-            </div>
+        <main id="top">
+            <form class="Search" aria-label="Recherche dans la base de données">
+                <label for="search-input" class="sr-only">Rechercher un jeu</label>
+                <input id="search-input" type="search" placeholder="Rechercher un jeu..." autocomplete="off">
+                <button type="submit">Chercher</button>
+            </form>
 
-            <section id="presentation" class="presentation"></section>
-            <section id="jeux" class="jeux"></section>
-            <section id="quetes" class="quetes"></section>
-            <section id="carte" class="carte"></section>
-            <section id="boss" class="boss"></section>
-            <section id="equipement" class="equipement"></section>
+            <section id="galerie" class="galerie-wrapper" aria-label="Galerie d'aperçu">
+                <div class="galerie">
+                    <img src="public/assets/image/Paysage.jpg" class="active" alt="Aperçu 1 de la galerie">
+                    <img src="public/assets/image/Paysages.jpg" alt="Aperçu 2 de la galerie">
+                </div>
+                <div class="galerie-controles">
+                    <button type="button" id="flechePrecedente" class="fleche-galerie fleche-precedente" aria-label="Image précédente">‹</button>
+                    <button type="button" id="flecheSuivante" class="fleche-galerie fleche-suivante" aria-label="Image suivante">›</button>
+                </div>
+            </section>
         </main>
     </div>
 
+    <!-- À garder uniquement si animation.js utilise jQuery -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
     <script src="js/animation.js" defer></script>
 </body>
