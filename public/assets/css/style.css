@@ -125,6 +125,19 @@ body {
     color: #EAF3FA;
 }
 
+/* Catégories sous la barre de recherche */
+.categories-nav {
+    width: 100%;
+    max-width: 1100px;
+    margin: 12px auto 20px;
+    padding: 0 20px;
+}
+
+.categories-nav .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
 /* Galerie / pseudo-carrousel */
 .galerie-wrapper {
     position: relative;
@@ -216,6 +229,15 @@ body {
 
     .menu-toggle:checked ~ .nav-links {
         display: flex;
+    }
+
+    .categories-nav .nav-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+        padding: 8px 0;
     }
 
     .Search {
