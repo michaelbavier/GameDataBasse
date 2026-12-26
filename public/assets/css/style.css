@@ -204,6 +204,60 @@ body {
     color: #101C32;
 }
 
+/* Jeux du moment */
+.jeux-moment {
+    width: 100%;
+    max-width: 1100px;
+    margin: 36px auto 0;
+    padding: 0 20px 48px;
+}
+
+.jeux-moment h2 {
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    font-size: 1.4rem;
+    border-bottom: 1px solid rgba(234, 243, 250, 0.18);
+}
+
+.cartes-jeux {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.carte-jeu {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px;
+    border: 1px solid rgba(234, 243, 250, 0.15);
+    border-radius: 10px;
+    background-color: #192B46;
+}
+
+.nom-jeu {
+    font-size: 1.15rem;
+}
+
+.description-jeu {
+    color: rgba(234, 243, 250, 0.85);
+    font-size: 0.95rem;
+}
+
+.lien-jeu {
+    align-self: flex-start;
+    color: #EAF3FA;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(234, 243, 250, 0.5);
+    padding-bottom: 2px;
+}
+
+.lien-jeu:hover,
+.lien-jeu:focus-visible {
+    border-bottom-color: #EAF3FA;
+}
+
 @media (max-width: 768px) {
     .navbar {
         position: relative;
