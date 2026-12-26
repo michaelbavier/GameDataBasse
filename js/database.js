@@ -56,7 +56,7 @@
       return;
     }
 
-    fetch('donnees_game.json')
+    fetch('data/donnees_game.json')
       .then(function (response) {
         if (!response.ok) {
           throw new Error('Erreur HTTP ' + response.status);
@@ -77,7 +77,7 @@
         });
       })
       .catch(function () {
-        container.textContent = 'Impossible de charger donnees_game.json.';
+        container.textContent = 'Impossible de charger data/donnees_game.json.';
       });
   }
 
