@@ -75,12 +75,48 @@
     });
   }
 
+  function initRecherche($) {
+    var $form = $('.Search');
+    var $input = $form.find('input[type="search"]');
+
+    if ($form.length === 0 || $input.length === 0) {
+      return;
+    }
+
+    var $sections = $('main section[id]').not('#galerie, #presentation');
+
+    function filtrer(terme) {
+      var q = terme.trim().toLowerCase();
+
+      if (!q) {
+        $sections.show();
+        return;
+      }
+
+      $sections.each(function () {
+        var $sec = $(this);
+        var texte = ($sec.attr('id') + ' ' + $sec.text()).toLowerCase();
+        $sec.toggle(texte.indexOf(q) !== -1);
+      });
+    }
+
+    $form.on('submit', function (e) {
+      e.preventDefault();
+      filtrer($input.val());
+    });
+
+    $input.on('input', function () {
+      filtrer($input.val());
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initPopup();
 
     if (window.jQuery) {
       window.jQuery(function ($) {
         initGalerie($);
+        initRecherche($);
       });
     }
   });
