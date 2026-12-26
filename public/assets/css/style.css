@@ -53,6 +53,25 @@ body {
     text-decoration: none;
 }
 
+/* Barre de recherche */
+
+.Search{ display: flex;
+justify-content: center;
+align-items: center;
+gap: 8px;width: 100%;
+margin: 20px auto;
+padding: 0 16px;}
+
+.Search input [type="search"]{
+  width: 100%;max-width: 600px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.Search button {padding: 10px 18px;
+font-style: 1rem; cursor: pointer;}
+
 /* Galerie / pseudo-carrousel */
 .galerie-wrapper {
     width: 100%;
